@@ -39,14 +39,18 @@ This repository contains the official implementation of the paper **"Do we still
 ## 📁 Repository Structure
 
 - `classifier/`: Implementation of different classification strategies and model-specific wrappers.
-- `datasets/`: Data for ASQP and TASD tasks (Rest15, Rest16, Hotels, Coursera, etc.).
-- `fs_examples/`: Few-shot examples used for in-context learning.
+- `datasets/`: Data for ASQP and TASD tasks (Rest15, Rest16, Hotels, Coursera, etc.), not included (see Datasets).
+- `fs_examples/`: Few-shot examples used for in-context learning, not included (see Datasets).
 - `generations/`: Output directory for LLM-generated predictions and baselines.
 - `prompt/`: Template files for different prompting strategies.
 - `study/`: Main execution scripts for the experimental studies (zero-shot, few-shot, etc.).
 - `dataloader.py`, `promptloader.py`: Utilities for loading data and prompts.
 - `evaluation.py`, `validator.py`: Scripts for calculating metrics and validating outputs.
 - `llm.py`: Interface for interacting with Large Language Models.
+
+## 📦 Datasets
+
+The datasets (Rest15, Rest16, Hotels, Coursera) and the few-shot examples are not included in this repository. They are available on request. Place them in `datasets/` and `fs_examples/`. These paths are listed in `.gitignore`.
 
 ## 🛠️ Setup & Usage
 
